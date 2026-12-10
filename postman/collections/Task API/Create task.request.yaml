@@ -1,0 +1,41 @@
+$kind: http-request
+url: http://localhost:5000/api/tasks
+method: POST
+headers:
+  Content-Type: application/json
+body:
+  type: text
+  content: |-
+    [
+      {
+        "title": "Complete project report",
+        "description": "Write and review the final project report",
+        "isCompleted": true,
+        "dueDate": "2026-12-15T17:00:00.000Z"
+      },
+      {
+        "title": "Study database concepts",
+        "description": "Review MongoDB queries and data modeling",
+        "isCompleted": false,
+        "dueDate": "2026-12-18T17:00:00.000Z"
+      },
+      {
+        "title": "Submit programming assignment",
+        "description": "Check the code and submit the assignment",
+        "isCompleted": true,
+        "dueDate": "2026-12-20T17:00:00.000Z"
+      },
+      {
+        "title": "Organize lecture notes",
+        "description": "Sort notes by subject and week",
+        "isCompleted": false,
+        "dueDate": "2026-12-22T17:00:00.000Z"
+      },
+      {
+        "title": "Prepare presentation",
+        "description": "Create slides and practice the presentation",
+        "isCompleted": false,
+        "dueDate": "2026-12-24T17:00:00.000Z"
+      }
+    ]
+order: 1000

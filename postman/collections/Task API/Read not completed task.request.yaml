@@ -1,0 +1,9 @@
+$kind: http-request
+url: http://localhost:5000/api/tasks?completed=false
+method: GET
+queryParams:
+  completed: "false"
+body:
+  type: json
+  content: ""
+order: 4000

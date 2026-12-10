@@ -1,0 +1,129 @@
+{
+  "info": {
+    "name": "Task API",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Create task",
+      "request": {
+        "method": "POST",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "body": {
+          "mode": "raw",
+          "raw": "[\n  {\n    \"title\": \"Complete project report\",\n    \"description\": \"Write and review the final project report\",\n    \"isCompleted\": true,\n    \"dueDate\": \"2026-12-15T17:00:00.000Z\"\n  },\n  {\n    \"title\": \"Study database concepts\",\n    \"description\": \"Review MongoDB queries and data modeling\",\n    \"isCompleted\": false,\n    \"dueDate\": \"2026-12-18T17:00:00.000Z\"\n  },\n  {\n    \"title\": \"Submit programming assignment\",\n    \"description\": \"Check the code and submit the assignment\",\n    \"isCompleted\": true,\n    \"dueDate\": \"2026-12-20T17:00:00.000Z\"\n  },\n  {\n    \"title\": \"Organize lecture notes\",\n    \"description\": \"Sort notes by subject and week\",\n    \"isCompleted\": false,\n    \"dueDate\": \"2026-12-22T17:00:00.000Z\"\n  },\n  {\n    \"title\": \"Prepare presentation\",\n    \"description\": \"Create slides and practice the presentation\",\n    \"isCompleted\": false,\n    \"dueDate\": \"2026-12-24T17:00:00.000Z\"\n  }\n]",
+          "options": { "raw": { "language": "json" } }
+        },
+        "url": {
+          "raw": "http://localhost:5000/api/tasks",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "5000",
+          "path": ["api", "tasks"]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Read all tasks",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:5000/api/tasks",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "5000",
+          "path": ["api", "tasks"]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Read completed tasks",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:5000/api/tasks?completed=true",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "5000",
+          "path": ["api", "tasks"],
+          "query": [{ "key": "completed", "value": "true" }]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Read not completed task",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:5000/api/tasks?completed=false",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "5000",
+          "path": ["api", "tasks"],
+          "query": [{ "key": "completed", "value": "false" }]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Read Indiviudal",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:5000/api/tasks/6b1a7270117944ada4c7736e",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "5000",
+          "path": ["api", "tasks", "6b1a7270117944ada4c7736e"]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Update task",
+      "request": {
+        "method": "PUT",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"description\": \"Sort notes by subject id and session\"\n}",
+          "options": { "raw": { "language": "json" } }
+        },
+        "url": {
+          "raw": "http://localhost:5000/api/tasks/6b1a7270117944ada4c77371",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "5000",
+          "path": ["api", "tasks", "6b1a7270117944ada4c77371"]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Delete task",
+      "request": {
+        "method": "DELETE",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:5000/api/tasks/6b1a7270117944ada4c77371",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "5000",
+          "path": ["api", "tasks", "6b1a7270117944ada4c77371"]
+        }
+      },
+      "response": []
+    }
+  ],
+  "variable": [
+    { "key": "baseUrl", "value": "http://localhost:5000" },
+    { "key": "taskId", "value": "replace-with-task-id" }
+  ]
+}

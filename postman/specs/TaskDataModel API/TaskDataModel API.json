@@ -1,0 +1,35 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "TaskDataModel API",
+    "version": "1.0.0",
+    "description": ""
+  },
+  "servers": [
+    {
+      "url": "http://localhost:5000"
+    }
+  ],
+  "paths": {
+    "/api/tasks": {
+      "post": {
+        "summary": "Create task",
+        "responses": {}
+      },
+      "get": {
+        "summary": "Read all tasks",
+        "responses": {}
+      }
+    },
+    "/api/tasks/6b1a7270117944ada4c77371": {
+      "put": {
+        "summary": "Update task",
+        "responses": {}
+      },
+      "delete": {
+        "summary": "Delete task",
+        "responses": {}
+      }
+    }
+  }
+}

@@ -1,0 +1,12 @@
+# Use this workspace to collaborate
+workspace:
+  id: 14961684-2948-4b29-8830-7df551aa5ad1
+
+localResources:
+  specs:
+    - ../postman/specs/TaskDataModel API/TaskDataModel API.json
+    - ../postman/specs/Task Data Model API/Task Data Model API.json
+resourceNameMappings:
+  specs:
+    - ../postman/specs/TaskDataModel API/TaskDataModel API.json: TaskDataModel API
+    - ../postman/specs/Task Data Model API/Task Data Model API.json: Task Data Model API
