@@ -45,7 +45,6 @@ router.get('/:id', async (req, res, next) => {
     next(error);
   }
 });
-
 router.put('/:id', async (req, res, next) => {
   if (!isValidId(req.params.id)) {
     return res.status(400).json({ message: 'Invalid task id' });
@@ -64,12 +63,10 @@ router.put('/:id', async (req, res, next) => {
     next(error);
   }
 });
-
 router.delete('/:id', async (req, res, next) => {
   if (!isValidId(req.params.id)) {
     return res.status(400).json({ message: 'Invalid task id' });
   }
-
   try {
     const task = await Task.findByIdAndDelete(req.params.id);
     if (!task) {
